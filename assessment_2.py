@@ -26,7 +26,7 @@ def on_click(idx):
             messagebox.showinfo("Game Over", f"Player {current_player} wins!")
             root.destroy()
         elif all(btn["text"] != "" for btn in buttons):
-            messagebox.showinfo("Game Over", "It's a draw!")
+            messagebox.showinfo("Game Over", "Its a draw. Try winning the next round.")
             root.destroy()
         else:
             current_player = "O" if current_player == "X" else "X"
