@@ -26,3 +26,26 @@ def board_full():
     return " " not in board
 
 player = "X"
+
+while True:
+    show_board()
+
+    move = int(input(f"Player {player}, choose position (1-9): ")) - 1
+
+    if board[move] == " ":
+        board[move] = player
+    else:
+        print("Spot already taken!")
+        continue
+
+    if check_win(player):
+        show_board()
+        print(f"🎉 Player {player} wins!")
+        break
+
+    if board_full():
+        show_board()
+        print("It's a draw!")
+        break
+
+    player = "O" if player == "X" else "X"
