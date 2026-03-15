@@ -1,3 +1,4 @@
+# Running full game in console to check for errors
 # Tic Tac Toe Game
 
 board = [" "] * 9
